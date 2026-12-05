@@ -142,7 +142,7 @@ def render_evaluation(
     try:
         router_results = json.loads(router_path.read_text())
     except json.JSONDecodeError:
-        st.caption("Router benchmark is currently being written.")
+        st.caption("Router benchmark is still being written.")
         return
 
     router_rows = []
